@@ -1,7 +1,7 @@
 import SectionHeading from "@/components/ui/SectionHeading";
 import Reveal from "@/components/ui/Reveal";
 
-const CRISTO_IMG = "https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1600&q=80";
+const CRISTO_IMG = "/literatura.png";
 
 export default function IdentidadCristiana() {
   return (

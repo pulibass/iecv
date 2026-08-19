@@ -21,7 +21,7 @@ import { PROJECT_2027 } from "@/data/project2027";
 
 const HERO_IMG = "/institucion.png";
 const IDENTITY_IMG = "/identidad.png";
-const CRISTO_IMG = "https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1200&q=80";
+const CRISTO_IMG = "/literatura.png";
 
 function StatBlock({ value, suffix = "", label }: { value: number; suffix?: string; label: string }) {
   const ref = useRef(null);

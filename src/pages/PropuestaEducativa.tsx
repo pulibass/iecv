@@ -24,7 +24,7 @@ export default function PropuestaEducativa() {
       <section data-nav-theme="light" className="w-full py-20" style={{ backgroundColor: "#FFFFFF" }}>
         <div className="max-w-8xl mx-auto px-6 md:px-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-5">
-            <ImageReveal src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=1200&q=80" alt="Estudiantes en clase" aspect="4 / 5" />
+            <ImageReveal src="/propuestaeducativa.png" alt="Estudiantes en clase" aspect="4 / 5" />
           </div>
           <div className="lg:col-span-6 lg:col-start-7">
             <p style={{ fontSize: 17, lineHeight: 1.8, color: "#68636A" }}>

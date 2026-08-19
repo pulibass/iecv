@@ -3,7 +3,7 @@ import type { HistoryStage, Quote } from "@/types";
 export const HISTORY_STAGES: HistoryStage[] = [
   {
     id: "1",
-    year: "2021",
+    year: "2020",
     title: "La fundación",
     description:
       "Cita con la Vida abre sus puertas con un grupo reducido de familias y la convicción de que educar es acompañar a cada estudiante en su desarrollo integral.",
@@ -12,7 +12,7 @@ export const HISTORY_STAGES: HistoryStage[] = [
   },
   {
     id: "2",
-    year: "2023",
+    year: "2022",
     title: "Apertura del nivel Primario",
     description: "El crecimiento de la comunidad educativa impulsa la apertura completa del nivel Primario.",
     images: ["https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=80"],
@@ -20,7 +20,7 @@ export const HISTORY_STAGES: HistoryStage[] = [
   },
   {
     id: "3",
-    year: "2024",
+    year: "2023",
     title: "Nivel Secundario",
     description: "Se incorpora el nivel Secundario, completando una trayectoria educativa integral.",
     images: ["https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"],
@@ -47,7 +47,7 @@ export const HISTORY_STAGES: HistoryStage[] = [
     year: "2027",
     title: "Nuevo Salón de Eventos Múltiples",
     description: "Un nuevo espacio pensado para que la comunidad educativa siga creciendo.",
-    images: ["https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80"],
+    images: ["/centrodeeventos.png"],
     order: 6,
   },
 ];

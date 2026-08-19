@@ -63,7 +63,7 @@ export const ACTIVITIES: Activity[] = [
     name: "Lectura",
     shortDescription: "El hábito lector como puerta a otros mundos.",
     longDescription: "Espacios semanales de lectura compartida que fomentan la comprensión y el gusto por los libros.",
-    coverImage: "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80",
+    coverImage: "/literatura.png",
     size: "md",
   },
   {

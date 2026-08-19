@@ -15,7 +15,7 @@ const SUBPAGES = [
 export default function Institucion() {
   return (
     <>
-      <PageHero eyebrow="Institución" title="Una comunidad con identidad propia" subtitle="Más de 30 años formando estudiantes de manera integral." />
+      <PageHero eyebrow="Institución" title="Una comunidad con identidad propia" subtitle="Más de 6 años formando estudiantes de manera integral." />
 
       <section data-nav-theme="light" className="w-full py-20" style={{ backgroundColor: "#FFFFFF" }}>
         <div className="max-w-8xl mx-auto px-6 md:px-10 grid grid-cols-1 md:grid-cols-2 gap-14">

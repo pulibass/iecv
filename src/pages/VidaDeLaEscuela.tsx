@@ -7,9 +7,9 @@ import ImageReveal from "@/components/ui/ImageReveal";
 import QuoteBlock from "@/components/ui/QuoteBlock";
 import { HISTORY_STAGES, FOUNDER_QUOTE } from "@/data/history";
 
-const HERO_IMG = "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=1920&q=80";
-const VIDEO_POSTER = "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=80";
-const VIDEO_SRC = "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4";
+const HERO_IMG = "/banner-identidad-cristiana.png";
+const VIDEO_POSTER = "/iframevideo.png";
+const VIDEO_SRC = "https://youtu.be/QCkg2hG0BY0?si=dyVBhQHZk4k2f4Lk";
 
 export default function VidaDeLaEscuela() {
   const [playing, setPlaying] = useState(false);
@@ -46,10 +46,16 @@ export default function VidaDeLaEscuela() {
           <Reveal>
             <div className="relative overflow-hidden rounded" style={{ aspectRatio: "16 / 9" }}>
               {playing ? (
-                <video src={VIDEO_SRC} controls autoPlay className="w-full h-full object-cover" style={{ backgroundColor: "#000" }} />
+                <iframe
+                  src="https://www.youtube.com/embed/QCkg2hG0BY0?controls=0&loop=1&playlist=QCkg2hG0BY0&rel=0&playsinline=1"
+                  title="El recorrido de Cita con la Vida"
+                  className="w-full h-full"
+                  allow="autoplay; encrypted-media; picture-in-picture"
+                  allowFullScreen
+                />
               ) : (
                 <button type="button" onClick={() => setPlaying(true)} data-cursor="ver" className="absolute inset-0 w-full h-full" aria-label="Reproducir video">
-                  <img src={VIDEO_POSTER} alt="" className="w-full h-full object-cover" />
+                  {<img src={VIDEO_POSTER} alt="" className="w-full h-full object-cover" />}
                   <div className="absolute inset-0 bg-black/35 flex items-center justify-center">
                     <div className="w-16 h-16 rounded-full bg-white/90 flex items-center justify-center">
                       <Play size={22} className="text-[#662B41] ml-0.5" fill="currentColor" />
@@ -58,7 +64,7 @@ export default function VidaDeLaEscuela() {
                 </button>
               )}
             </div>
-            <p className="mt-4 text-center text-white/40 text-xs">* Video de referencia — reemplazar por el video institucional real.</p>
+            <p className="mt-4 text-center text-white/40 text-xs"></p>
           </Reveal>
         </div>
       </section>

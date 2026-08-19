@@ -22,9 +22,9 @@ export default function InstitucionEscudo() {
       <section data-nav-theme="light" className="w-full py-20" style={{ backgroundColor: "#FFFFFF" }}>
         <div className="max-w-8xl mx-auto px-6 md:px-10 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
           <Reveal className="flex justify-center">
-            <div className="relative w-64 h-64 rounded-full flex items-center justify-center" style={{ border: "2px solid #662B41" }}>
+            <div className="relative w-80 h-80 rounded-full flex items-center justify-center" >
               <span className="font-extrabold text-center px-6" style={{ color: "#662B41", fontSize: 15, lineHeight: 1.4 }}>
-                Placeholder<br />escudo institucional
+                <img src="/logobordo.png" alt="logo" />
               </span>
             </div>
           </Reveal>
