@@ -8,7 +8,7 @@ export const ACTIVITIES: Activity[] = [
     shortDescription: "Pensamiento lógico y creación digital desde Primario.",
     longDescription:
       "Los estudiantes aprenden a pensar de forma estructurada, resolver problemas paso a paso y crear sus primeros proyectos digitales, desde juegos simples hasta animaciones interactivas.",
-    coverImage: "https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?auto=format&fit=crop&w=1000&q=80",
+    coverImage: "/programacion.png",
     size: "lg",
   },
   {
@@ -18,7 +18,7 @@ export const ACTIVITIES: Activity[] = [
     shortDescription: "Estrategia y concentración, dentro y fuera del aula.",
     longDescription:
       "El ajedrez se trabaja como herramienta pedagógica: mejora la concentración, la planificación y la toma de decisiones. La institución participa en torneos internos e interescolares.",
-    coverImage: "https://images.unsplash.com/photo-1560174038-da43ac74f01b?auto=format&fit=crop&w=800&q=80",
+    coverImage: "/ajedrez.png",
     size: "md",
   },
   {
@@ -27,7 +27,7 @@ export const ACTIVITIES: Activity[] = [
     name: "Danza",
     shortDescription: "Expresión corporal y trabajo en equipo.",
     longDescription: "Un espacio de expresión artística donde el cuerpo se convierte en herramienta de comunicación.",
-    coverImage: "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=80",
+    coverImage: "/danza.jpg",
     size: "md",
   },
   {
@@ -45,7 +45,7 @@ export const ACTIVITIES: Activity[] = [
     name: "Música",
     shortDescription: "Formación auditiva e interpretación instrumental.",
     longDescription: "Desde el reconocimiento de ritmos hasta la práctica instrumental, acompañando la formación integral.",
-    coverImage: "https://images.unsplash.com/photo-1519683384663-c9b34271669c?auto=format&fit=crop&w=1000&q=80",
+    coverImage: "/musica.png",
     size: "lg",
   },
   {
@@ -54,7 +54,7 @@ export const ACTIVITIES: Activity[] = [
     name: "Arte",
     shortDescription: "Exploración visual y técnicas plásticas.",
     longDescription: "Un espacio de exploración con distintas técnicas plásticas y mirada creativa propia.",
-    coverImage: "https://images.unsplash.com/photo-1499892477393-f675706cbe6e?auto=format&fit=crop&w=800&q=80",
+    coverImage: "/arte.jpg",
     size: "md",
   },
   {

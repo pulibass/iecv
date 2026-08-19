@@ -33,7 +33,7 @@ export const NEWS: NewsPost[] = [
     excerpt: "El nivel Secundario se amplía con un nuevo año a partir de 2027.",
     content:
       "A partir de 2027, el nivel Secundario contará con un nuevo 6.º año, ampliando la propuesta educativa y consolidando la trayectoria completa dentro de la institución.",
-    coverImage: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+    coverImage: "/abanderados.png",
     category: "Institucional",
     tags: ["2027", "secundario"],
     publishedAt: "2026-07-15",

@@ -20,7 +20,7 @@ import { TESTIMONIALS } from "@/data/history";
 import { PROJECT_2027 } from "@/data/project2027";
 
 const HERO_IMG = "/institucion.png";
-const IDENTITY_IMG = "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=1200&q=80";
+const IDENTITY_IMG = "/identidad.png";
 const CRISTO_IMG = "https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1200&q=80";
 
 function StatBlock({ value, suffix = "", label }: { value: number; suffix?: string; label: string }) {
@@ -205,13 +205,13 @@ export default function Home() {
 
       {/* ============================= VIDA DE LA ESCUELA (teaser oscuro) ============================= */}
       <section data-nav-theme="dark" className="relative w-full py-32 overflow-hidden flex items-center" style={{ minHeight: "70vh" }}>
-        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=1600&q=80" alt="" className="absolute inset-0 w-full h-full object-cover" />
+        <img src="/profesores.png" alt="" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0" style={{ background: "linear-gradient(90deg, rgba(23,21,24,0.9) 0%, rgba(23,21,24,0.5) 60%, rgba(23,21,24,0.2) 100%)" }} />
         <div className="relative z-10 max-w-8xl mx-auto px-6 md:px-10 w-full">
           <SectionHeading eyebrow="Recorrés" title="Una historia que sigue creciendo" tone="light" size="xl" className="max-w-lg" />
           <Reveal delay={0.15}>
             <p className="mt-6 max-w-md text-white/75" style={{ fontSize: 16, lineHeight: 1.75 }}>
-              Más de 30 años construyendo, paso a paso, la comunidad educativa que somos hoy.
+              Más de 6 años construyendo, paso a paso, la comunidad educativa que somos hoy.
             </p>
             <Link to="/vida-de-la-escuela" data-cursor="abrir" className="mt-8 inline-flex items-center gap-2 text-sm font-semibold uppercase text-white border-b border-white/50 pb-1">
               Ver la historia completa <ArrowRight size={16} />
