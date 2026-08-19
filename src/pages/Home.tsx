@@ -310,7 +310,7 @@ export default function Home() {
           <Reveal delay={0.15}>
             <div className="mt-10 flex justify-center">
               <MagneticButton as="a" href="/inscripciones" className="relative inline-flex items-center gap-2 text-sm font-semibold uppercase px-8 py-4 rounded-full" strength={0.25}>
-                <span style={{ backgroundColor: "#662B41" }} className="absolute inset-0 rounded-full -z-10" />
+                <span style={{ backgroundColor: "#662B41" }} className="absolute inset-0 rounded-full -z-0" />
                 <span className="relative z-10 flex items-center gap-2" style={{ color: "#fff" }}>
                   Inscripciones <ArrowRight size={16} />
                 </span>
