@@ -45,7 +45,7 @@ export const NEWS: NewsPost[] = [
     excerpt: "La obra del Salón de Eventos Múltiples continúa en marcha de cara a 2027.",
     content:
       "Las obras del nuevo Salón de Eventos Múltiples continúan en marcha. El espacio contará con cancha de básquet, sector para patín y otros deportes, salón cerrado y tribunas tipo gradas.",
-    coverImage: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80",
+    coverImage: "/centrodeeventos.png",
     category: "Institucional",
     tags: ["proyecto 2027", "obra"],
     publishedAt: "2026-07-10",

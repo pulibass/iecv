@@ -8,8 +8,9 @@ export const PROJECT_2027: Project = {
     "Un espacio pensado para que la comunidad educativa siga creciendo: deporte, eventos institucionales y encuentros comunitarios bajo un mismo techo.",
   targetYear: "2027",
   images: [
+    "/salontechado.jpg",
     "/centrodeeventos.png",
-    "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=80",
+    
   ],
   features: [
     "Cancha de básquet",
